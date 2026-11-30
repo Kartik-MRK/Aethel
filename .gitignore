@@ -115,6 +115,9 @@ secrets.txt
 # regenerates byte-for-byte.
 .demo/
 
+# Local recorded demo run, including its environment, stores, and evidence.
+/demov/
+
 # The Hub's own store. AETHEL_HUB_DATA defaults to ./hub-data relative to the
 # process CWD, so running the server from the repo root creates one right here.
 # It is state, not source.
